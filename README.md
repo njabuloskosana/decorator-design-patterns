@@ -1,6 +1,6 @@
 # The Decorator Pattern: Building Notification Systems Like Sandwiches 🥪
 
-
+![alt text](<Screenshot 2025-09-26 104043.png>)
 **"Let's start with a problem we've all faced. Imagine you're building a notification system..."**
 
 ### The Challenge
